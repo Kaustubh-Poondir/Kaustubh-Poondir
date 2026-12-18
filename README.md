@@ -78,7 +78,25 @@ A defensive security project focused on making suspicious system activity easier
   </tr>
 </table>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,linux,git,github,vscode&theme=dark" alt="Technical Stack" />
+  <a href="https://www.python.org/" title="Visit Python">
+    <img src="https://skillicons.dev/icons?i=python&theme=dark" width="48" alt="Python" />
+  </a>
+  &nbsp;
+  <a href="https://www.kernel.org/" title="Visit Linux">
+    <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" alt="Linux" />
+  </a>
+  &nbsp;
+  <a href="https://git-scm.com/" title="Visit Git">
+    <img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/" title="Visit GitHub">
+    <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://code.visualstudio.com/" title="Visit Visual Studio Code">
+    <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" alt="VS Code" />
+  </a>
 </p>
 
 ## Current focus
