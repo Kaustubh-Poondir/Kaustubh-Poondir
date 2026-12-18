@@ -60,12 +60,26 @@ A defensive security project focused on making suspicious system activity easier
 
 ## 03 / Technical interests
 
-| Artificial Intelligence | Cybersecurity | Software Engineering |
-| --- | --- | --- |
-| Local LLMs and adaptive inference | Defensive security and Linux | Modular architecture and testing |
-| Machine learning and evaluation | Process analysis and threat detection | Algorithms and developer tooling |
-
-<p align="center"><img src="https://skillicons.dev/icons?i=python,linux,git,github,vscode&amp;theme=dark" alt="Python, Linux, Git, GitHub and VS Code"></p>
+<table align="center">
+  <tr>
+    <th>Artificial Intelligence</th>
+    <th>Cybersecurity</th>
+    <th>Software Engineering</th>
+  </tr>
+  <tr>
+    <td align="center">Local LLMs and adaptive inference</td>
+    <td align="center">Defensive security and Linux</td>
+    <td align="center">Modular architecture and testing</td>
+  </tr>
+  <tr>
+    <td align="center">Machine learning and evaluation</td>
+    <td align="center">Process analysis and threat detection</td>
+    <td align="center">Algorithms and developer tooling</td>
+  </tr>
+</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,linux,git,github,vscode&theme=dark" alt="Technical Stack" />
+</p>
 
 ## Current focus
 
