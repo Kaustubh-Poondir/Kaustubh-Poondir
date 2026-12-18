@@ -1,43 +1,44 @@
-<div align="center">
+<p align="center"><img src="header.svg" alt="Kaustubh Poondir — AI, Security, Engineering" width="100%"></p>
 
-<img width="100%" alt="Kaustubh Poondir" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:080d16,100:164e63&amp;height=210&amp;section=header&amp;text=Kaustubh%20Poondir&amp;fontSize=42&amp;fontColor=e2e8f0&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=INTELLIGENCE%20%2F%20SECURITY%20%2F%20SYSTEMS&amp;descAlignY=60&amp;descSize=15" />
+## 00 // Identity
 
-<img alt="AI systems, cybersecurity and software engineering" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=18&amp;pause=1200&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=480&amp;lines=Building+intelligent+systems;Exploring+cybersecurity;Engineering+from+first+principles" />
+<table><tr><td width="25%"><img src="avatar.jpg" alt="Cyber avatar" width="180"></td><td>
 
-</div>
+```text
+$ whoami
+Kaustubh Poondir
+$ interests
+AI/ML | Cybersecurity | Software Engineering
+$ status
+Building December
+```
 
-I build intelligent systems, security tools and software with a focus on understanding what happens beneath the abstraction.
+</td></tr></table>
 
-## Featured engineering
+I build intelligent systems and security tools with a focus on understanding the engineering beneath the abstraction.
 
-### [December](https://github.com/Kaustubh-Poondir/December)
+## 01 // Featured systems
 
-**Personal Cognitive Intelligence System**
+### [DECEMBER](https://github.com/Kaustubh-Poondir/December)
 
-![GENESIS](https://img.shields.io/badge/GENESIS-v0.1.0-164e63?style=flat-square) ![Tests](https://img.shields.io/badge/GENESIS_tests-100_passed-166534?style=flat-square) ![Inference](https://img.shields.io/badge/Inference-local-334155?style=flat-square)
+[![December GENESIS](https://raw.githubusercontent.com/Kaustubh-Poondir/December/master/assets/genesis-banner.png)](https://github.com/Kaustubh-Poondir/December)
 
-A local-first personal AI assistant built around adaptive inference routing, conversation management, context budgeting and a dedicated evaluation framework. Powered by Python, Ollama and Qwen3 8B.
+![GENESIS](https://img.shields.io/badge/GENESIS-v0.1.0-008da8?style=flat-square) ![Regression baseline](https://img.shields.io/badge/GENESIS_tests-100_passed-16805d?style=flat-square) [![CI](https://github.com/Kaustubh-Poondir/December/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Kaustubh-Poondir/December/actions/workflows/ci.yml)
+
+Local-first personal AI assistant featuring adaptive inference routing, conversation management, context budgeting and evaluation infrastructure. Built with Python, Ollama and Qwen3 8B.
 
 ### [PS-Monitor](https://github.com/Kaustubh-Poondir/PS-Monitor)
 
 Process monitoring and security tooling.
 
-## Technical stack
+## 02 // Technology stack
 
-<img alt="Python, Git, VS Code" src="https://skillicons.dev/icons?i=py,git,vscode&amp;theme=dark" />
+![Python](https://img.shields.io/badge/Python-080f15?style=for-the-badge&logo=python&logoColor=00d9ef) ![Git](https://img.shields.io/badge/Git-080f15?style=for-the-badge&logo=git&logoColor=00d9ef) ![Ollama](https://img.shields.io/badge/Ollama-080f15?style=for-the-badge&logo=ollama&logoColor=00d9ef) ![Pytest](https://img.shields.io/badge/Pytest-080f15?style=for-the-badge&logo=pytest&logoColor=00d9ef)
 
-Python · Ollama · Qwen3 · Pytest · Rich · PowerShell
+## 03 // Current focus
 
-## Current focus
-
-Local AI systems, machine learning foundations, defensive security and modular software architecture.
+Local AI systems, defensive security, algorithms and modular software architecture.
 
 ---
 
-<div align="center">
-
-*Building systems to understand them.*
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:080d16,100:164e63&amp;height=90&amp;section=footer" />
-
-</div>
+<p align="center"><code>END OF TRANSMISSION // SYSTEM ACTIVE</code></p>
