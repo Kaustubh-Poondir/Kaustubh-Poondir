@@ -1,44 +1,76 @@
-<p align="center"><img src="header.svg" alt="Kaustubh Poondir — AI, Security, Engineering" width="100%"></p>
+<p align="center"><img src="header.svg" width="100%" alt="Kaustubh Poondir — AI, cybersecurity and software engineering"></p>
 
-## 00 // Identity
+## About me
 
-<table><tr><td width="25%"><img src="avatar.jpg" alt="Cyber avatar" width="180"></td><td>
+<img align="right" src="portrait.jpg" width="170" alt="Cyber-themed personal avatar">
 
-```text
-$ whoami
-Kaustubh Poondir
-$ interests
-AI/ML | Cybersecurity | Software Engineering
-$ status
-Building December
-```
+Hey, I'm Kaustubh. I like figuring out what happens behind the scenes when software runs. AI and computer security are the two areas I keep coming back to, and most of my learning happens by building something, getting stuck, and working out why.
 
-</td></tr></table>
+Right now, I'm building December, my own local AI assistant. I've also been exploring defensive security on Linux through PS-Monitor. I enjoy the process of turning an idea into something that actually works.
 
-I build intelligent systems and security tools with a focus on understanding the engineering beneath the abstraction.
+<br clear="all">
 
-## 01 // Featured systems
+<img src="cyan-divider.svg" width="100%" alt="">
 
-### [DECEMBER](https://github.com/Kaustubh-Poondir/December)
+## 01 / Artificial Intelligence
 
-[![December GENESIS](https://raw.githubusercontent.com/Kaustubh-Poondir/December/master/assets/genesis-banner.png)](https://github.com/Kaustubh-Poondir/December)
+<img align="right" src="ai.jpg" width="240" alt="Illustration of an AI processor and circuitry">
 
-![GENESIS](https://img.shields.io/badge/GENESIS-v0.1.0-008da8?style=flat-square) ![Regression baseline](https://img.shields.io/badge/GENESIS_tests-100_passed-16805d?style=flat-square) [![CI](https://github.com/Kaustubh-Poondir/December/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Kaustubh-Poondir/December/actions/workflows/ci.yml)
+### [December](https://github.com/Kaustubh-Poondir/December)
 
-Local-first personal AI assistant featuring adaptive inference routing, conversation management, context budgeting and evaluation infrastructure. Built with Python, Ollama and Qwen3 8B.
+**Personal Cognitive Intelligence System — GENESIS v0.1.0**
+
+A local-first personal AI assistant designed around privacy, adaptive inference and natural conversation.
+
+- Adaptive routing between Reflex and Cognitive inference modes.
+- Local Qwen3 8B inference through Ollama, with manual mode overrides.
+- Conversation sessions, context budgeting, history trimming and streaming responses.
+- Evaluation infrastructure with 40 structured cases and 100 passing regression tests at GENESIS.
+
+**Stack:** Python · Ollama · Qwen3 · Rich · Pytest
+
+[![CI](https://github.com/Kaustubh-Poondir/December/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Kaustubh-Poondir/December/actions/workflows/ci.yml) [![GENESIS](https://img.shields.io/badge/GENESIS-v0.1.0-0891b2?style=flat-square)](https://github.com/Kaustubh-Poondir/December/releases/tag/v0.1.0)
+
+<br clear="all">
+
+<img src="green-divider.svg" width="100%" alt="">
+
+## 02 / Cybersecurity
+
+<img align="right" src="security.jpg" width="240" alt="Concept illustration of Linux system monitoring">
 
 ### [PS-Monitor](https://github.com/Kaustubh-Poondir/PS-Monitor)
 
-Process monitoring and security tooling.
+**Linux Process & Service Security Monitor**
 
-## 02 // Technology stack
+A defensive security project focused on making suspicious system activity easier to identify and investigate.
 
-![Python](https://img.shields.io/badge/Python-080f15?style=for-the-badge&logo=python&logoColor=00d9ef) ![Git](https://img.shields.io/badge/Git-080f15?style=for-the-badge&logo=git&logoColor=00d9ef) ![Ollama](https://img.shields.io/badge/Ollama-080f15?style=for-the-badge&logo=ollama&logoColor=00d9ef) ![Pytest](https://img.shields.io/badge/Pytest-080f15?style=for-the-badge&logo=pytest&logoColor=00d9ef)
+- Process and service monitoring through dedicated system collectors.
+- Modular rule-based detection engine for suspicious behaviour.
+- Risk scoring and classification to help prioritise security alerts.
+- SHA-256-based alert deduplication, structured logging and automated tests.
 
-## 03 // Current focus
+**Stack:** Python · Linux · psutil
 
-Local AI systems, defensive security, algorithms and modular software architecture.
+[![Repository](https://img.shields.io/badge/PS--Monitor-Explore%20source-059669?style=flat-square)](https://github.com/Kaustubh-Poondir/PS-Monitor)
 
----
+<br clear="all">
 
-<p align="center"><code>END OF TRANSMISSION // SYSTEM ACTIVE</code></p>
+<img src="cyan-divider.svg" width="100%" alt="">
+
+## 03 / Technical interests
+
+| Artificial Intelligence | Cybersecurity | Software Engineering |
+| --- | --- | --- |
+| Local LLMs and adaptive inference | Defensive security and Linux | Modular architecture and testing |
+| Machine learning and evaluation | Process analysis and threat detection | Algorithms and developer tooling |
+
+<p align="center"><img src="https://skillicons.dev/icons?i=python,linux,git,github,vscode&amp;theme=dark" alt="Python, Linux, Git, GitHub and VS Code"></p>
+
+## Current focus
+
+Taking December beyond its GENESIS foundation, while continuing to learn about machine learning, defensive security and reliable software design.
+
+<img src="cyan-divider.svg" width="100%" alt="">
+
+<p align="center"><em>Building systems to understand them.</em></p>

@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="24" viewBox="0 0 1000 24"><path d="M0 12H460L472 3H528L540 12H1000" stroke="#22d3ee" stroke-opacity=".45" fill="none"/><circle cy="12" r="3" fill="#22d3ee"><animate attributeName="cx" values="0;1000" dur="5s" repeatCount="indefinite"/></circle></svg>
